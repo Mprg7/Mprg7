@@ -1,16 +1,12 @@
 <div align="center">
 
-# ⟨/⟩ MPRG
+<img src="./mprg-banner.png" alt="MPRG Developer Banner" width="100%">
 
-### MODESTE PRINGAO
+<br>
 
-**Self-Taught Developer | Cybersecurity Learner | Technology Enthusiast**
-
-`LEARN • BUILD • DEBUG • EVOLVE`
-
-![Profile](https://img.shields.io/badge/DEVELOPER-MPRG-8B5CF6?style=for-the-badge)
-![Status](https://img.shields.io/badge/STATUS-BUILDING-00C853?style=for-the-badge)
-![Location](https://img.shields.io/badge/LOCATION-GHANA-D4AF37?style=for-the-badge)
+![Profile](https://img.shields.io/badge/DEVELOPER-MPRG-8B5CF6?style=flat-square)
+![Status](https://img.shields.io/badge/STATUS-BUILDING-00C853?style=flat-square)
+![Location](https://img.shields.io/badge/LOCATION-GHANA-D4AF37?style=flat-square)
 
 </div>
 
